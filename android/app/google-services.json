@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1087527276906",
+    "project_id": "flash-chat-90373",
+    "storage_bucket": "flash-chat-90373.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087527276906:android:06ae4e4f6ca839eb9f1513",
+        "android_client_info": {
+          "package_name": "com.Olowookere.flash_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBZ4O7RUCitxO-2TvQ1WOYfTlD2RrGkNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
